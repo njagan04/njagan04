@@ -14,9 +14,6 @@
   <source media="(prefers-color-scheme: dark)" srcset="assets/oss-card-dark.svg">
   <img alt="Open source contributions by njagan04" src="assets/oss-card-light.svg">
 </picture>
-<!-- oss-links:start -->
-<p align="center">My pull requests in <a href="https://github.com/BaaRai/ARTEX/pulls?q=is%3Apr+author%3Anjagan04">ARTEX</a> · <a href="https://github.com/morluto/rea/pulls?q=is%3Apr+author%3Anjagan04">rea</a> · <a href="https://github.com/asheshgoplani/agent-deck/pulls?q=is%3Apr+author%3Anjagan04">agent-deck</a> · <a href="https://github.com/podman-container-tools/container-libs/pulls?q=is%3Apr+author%3Anjagan04">container-libs</a></p>
-<!-- oss-links:end -->
 
 <div align="right">
     <a href="https://jykroo.medium.com/" target="_blank" style="margin-right: 50px;">
