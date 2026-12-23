@@ -10,10 +10,12 @@
 <!--   ![snake gif](https://github.com/njagan04/njagan04/blob/output/github-snake-dark.svg) -->
 </div>
 
+<!-- Open source card, hidden for now
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="assets/oss-card-dark.svg">
   <img alt="Open source contributions by njagan04" src="assets/oss-card-light.svg">
 </picture>
+-->
 
 <div align="right">
     <a href="https://jykroo.medium.com/" target="_blank" style="margin-right: 50px;">
