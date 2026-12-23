@@ -16,7 +16,8 @@
   <path d="M272.9,116 C318.17499999999995,116 318.17499999999995,162 363.45,162" class="l"/>
   <path d="M272.9,116 C318.17499999999995,116 318.17499999999995,162 363.45,162" pathLength="1000" class="p" style="animation-delay:-0.0s"/>
   <path d="M242,208 C302.725,208 302.725,162 363.45,162" class="l o"/>
-  <path d="M738,116 C677.275,116 677.275,162 616.55,162" class="l o"/>
+  <path d="M738,116 C677.275,116 677.275,162 616.55,162" class="l"/>
+  <path d="M738,116 C677.275,116 677.275,162 616.55,162" pathLength="1000" class="p" style="animation-delay:-0.0s"/>
   <path d="M738,208 C677.275,208 677.275,162 616.55,162" class="l o"/>
   <g transform="translate(60,88)">
     <rect width="212.9" height="56" rx="4" fill="#f3f6fa" stroke="#d0d7de" />
@@ -31,7 +32,7 @@
   <g transform="translate(738,88)">
     <rect width="182" height="56" rx="4" fill="#f3f6fa" stroke="#d0d7de" />
     <text x="91" y="24" class="t">rea</text>
-    <text x="91" y="42" class="s">★508k · 1 open</text>
+    <text x="91" y="42" class="s">★508k · 1 merged</text>
   </g>
   <g transform="translate(738,180)">
     <rect width="182" height="56" rx="4" fill="#f3f6fa" stroke="#d0d7de" />
@@ -41,6 +42,6 @@
   <g transform="translate(363.45,134)">
     <rect width="253.1" height="56" rx="4" fill="#f3f6fa" stroke="#0f9d8a" filter="url(#glow)"/>
     <text x="126.55" y="24" class="t">njagan04</text>
-    <text x="126.55" y="42" class="s">2 merged PRs · 3 open · 4 reviews</text>
+    <text x="126.55" y="42" class="s">3 merged PRs · 2 open · 4 reviews</text>
   </g>
 </svg>

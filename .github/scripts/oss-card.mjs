@@ -50,7 +50,8 @@ const esc = (s) => String(s).replace(/[&<>"]/g, (c) => `&#${c.charCodeAt(0)};`);
 const width = (title, sub) => Math.max(150, title.length * 8.5, sub.length * 6.7) + 32; // ponytail: estimated text width, no font metrics
 
 const THEMES = {
-  dark: { bg: '#0d1b2e', box: '#172a45', edge: '#2b4060', line: '#33496b', title: '#dbe4f0', text: '#9fb0c8', accent: '#5eead4' },
+  // GitHub's own dark palette (Primer), so the card sits flush on the profile page
+  dark: { bg: '#0d1117', box: '#161b22', edge: '#30363d', line: '#3d444d', title: '#e6edf3', text: '#8b949e', accent: '#2bc4ab' },
   light: { bg: '#ffffff', box: '#f3f6fa', edge: '#d0d7de', line: '#c3ccd6', title: '#1f2328', text: '#57606a', accent: '#0f9d8a' },
 };
 
