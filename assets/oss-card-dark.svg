@@ -1,0 +1,46 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="980" height="284" viewBox="0 0 980 284" font-family="-apple-system,Segoe UI,Helvetica,Arial,sans-serif">
+  <title>Open source contributions by njagan04</title>
+  <style>
+    .t { fill: #dbe4f0; font-size: 14px; font-weight: 600; text-anchor: middle }
+    .s { fill: #5eead4; font: 11px ui-monospace,SFMono-Regular,Consolas,monospace; text-anchor: middle }
+    .h { fill: #dbe4f0; font-size: 16px; font-weight: 600 }
+    .l { fill: none; stroke: #33496b; stroke-width: 1.5 }
+    .o { stroke-dasharray: 4 5 }
+    .p { fill: none; stroke: #5eead4; stroke-width: 2; stroke-linecap: round; stroke-dasharray: 90 910; animation: flow 3.2s linear infinite }
+    @keyframes flow { from { stroke-dashoffset: 1000 } to { stroke-dashoffset: 0 } }
+    @media (prefers-reduced-motion: reduce) { .p { animation: none } }
+  </style>
+  <defs><filter id="glow" x="-30%" y="-50%" width="160%" height="200%"><feDropShadow dx="0" dy="0" stdDeviation="6" flood-color="#5eead4" flood-opacity="0.45"/></filter></defs>
+  <rect width="100%" height="100%" rx="8" fill="#0d1b2e"/>
+  <text x="32" y="40" class="h">Open source contributions</text>
+  <path d="M272.9,116 C318.17499999999995,116 318.17499999999995,162 363.45,162" class="l"/>
+  <path d="M272.9,116 C318.17499999999995,116 318.17499999999995,162 363.45,162" pathLength="1000" class="p" style="animation-delay:-0.0s"/>
+  <path d="M242,208 C302.725,208 302.725,162 363.45,162" class="l o"/>
+  <path d="M738,116 C677.275,116 677.275,162 616.55,162" class="l o"/>
+  <path d="M738,208 C677.275,208 677.275,162 616.55,162" class="l o"/>
+  <g transform="translate(60,88)">
+    <rect width="212.9" height="56" rx="4" fill="#172a45" stroke="#2b4060" />
+    <text x="106.45" y="24" class="t">ARTEX</text>
+    <text x="106.45" y="42" class="s">★50k · 2 merged · 4 reviews</text>
+  </g>
+  <g transform="translate(60,180)">
+    <rect width="182" height="56" rx="4" fill="#172a45" stroke="#2b4060" />
+    <text x="91" y="24" class="t">agent-deck</text>
+    <text x="91" y="42" class="s">★1.4k · 1 open</text>
+  </g>
+  <g transform="translate(738,88)">
+    <rect width="182" height="56" rx="4" fill="#172a45" stroke="#2b4060" />
+    <text x="91" y="24" class="t">rea</text>
+    <text x="91" y="42" class="s">★508k · 1 open</text>
+  </g>
+  <g transform="translate(738,180)">
+    <rect width="182" height="56" rx="4" fill="#172a45" stroke="#2b4060" />
+    <text x="91" y="24" class="t">container-libs</text>
+    <text x="91" y="42" class="s">★131 · 1 open</text>
+  </g>
+  <g transform="translate(363.45,134)">
+    <rect width="253.1" height="56" rx="4" fill="#172a45" stroke="#5eead4" filter="url(#glow)"/>
+    <text x="126.55" y="24" class="t">njagan04</text>
+    <text x="126.55" y="42" class="s">2 merged PRs · 3 open · 4 reviews</text>
+  </g>
+</svg>

@@ -10,6 +10,13 @@
 <!--   ![snake gif](https://github.com/njagan04/njagan04/blob/output/github-snake-dark.svg) -->
 </div>
 
+<a href="https://github.com/pulls?q=is%3Apr+author%3Anjagan04+-user%3Anjagan04">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="assets/oss-card-dark.svg">
+    <img alt="Open source contributions by njagan04" src="assets/oss-card-light.svg">
+  </picture>
+</a>
+
 <div align="right">
     <a href="https://jykroo.medium.com/" target="_blank" style="margin-right: 50px;">
       <img src="https://img.shields.io/static/v1?message=Medium&logo=&label=&color=12100E&logoColor=white&labelColor=&style=for-the-badge" height="25" alt="medium logo" />
