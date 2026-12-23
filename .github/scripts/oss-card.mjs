@@ -1,6 +1,6 @@
 // Draws assets/oss-card-{dark,light}.svg: my open source PRs and reviews as a flow chart.
 // Run: GITHUB_TOKEN=... node .github/scripts/oss-card.mjs
-import { mkdirSync, writeFileSync } from 'node:fs';
+import { mkdirSync, readFileSync, writeFileSync } from 'node:fs';
 
 const LOGIN = 'njagan04';
 const SKIP = ['sudhan2261004/s8-project', 'pragathish07/sales-dashboard']; // college projects, not open source
@@ -23,7 +23,7 @@ async function search(q) {
 const repos = new Map();
 const repo = (r) =>
   repos.get(r.nameWithOwner) ??
-  repos.set(r.nameWithOwner, { name: r.name, stars: r.stargazerCount, merged: 0, open: 0, reviews: 0 }).get(r.nameWithOwner);
+  repos.set(r.nameWithOwner, { full: r.nameWithOwner, name: r.name, stars: r.stargazerCount, merged: 0, open: 0, reviews: 0 }).get(r.nameWithOwner);
 const keep = (pr) => !pr.repository.isPrivate && !SKIP.includes(pr.repository.nameWithOwner);
 
 for (const pr of await search(`is:pr author:${LOGIN} -user:${LOGIN}`)) {
@@ -112,4 +112,17 @@ function card(t) {
 
 mkdirSync('assets', { recursive: true });
 for (const [name, t] of Object.entries(THEMES)) writeFileSync(`assets/oss-card-${name}.svg`, card(t));
+
+// README images can't hold links, so each repo gets a text link under the card: its PRs, filtered to mine.
+const links = list
+  .map((r) => `<a href="https://github.com/${r.full}/pulls?q=is%3Apr+author%3A${LOGIN}">${esc(r.name)}</a>`)
+  .join(' · ');
+const readme = readFileSync('README.md', 'utf8');
+writeFileSync(
+  'README.md',
+  readme.replace(
+    /(<!-- oss-links:start -->)[\s\S]*?(<!-- oss-links:end -->)/,
+    `$1\n<p align="center">My pull requests in ${links}</p>\n$2`,
+  ),
+);
 console.log(list.map((r) => `${r.name}: ${stats(r)}`).join('\n'));
